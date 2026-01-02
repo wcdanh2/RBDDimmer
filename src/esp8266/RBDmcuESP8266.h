@@ -2,7 +2,6 @@
 #define RBDMCUESP8266_H
 
 #include "Arduino.h"
-#include "RBDdimmer.h"
 #include "pins_arduino.h"
 #include <stdio.h>
 #include "ets_sys.h"

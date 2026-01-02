@@ -1,6 +1,6 @@
 #if defined(ARDUINO_ARCH_ESP8266)
 
-#include "RBDmcuESP8266.h"
+#include "RBDdimmer.h"
 
 
 int pulseWidth = 1;
